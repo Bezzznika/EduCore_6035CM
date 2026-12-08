@@ -1,0 +1,5 @@
+[Unit]
+Description=Encrypted Restic backup of Moodle
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/moodle-backup.sh
