@@ -1,0 +1,5 @@
+# Lines set in /etc/login.defs by scripts/04_server_harden.sh (AUD-05)
+PASS_MAX_DAYS 90
+PASS_MIN_DAYS 1
+UMASK 027
+SHA_CRYPT_MIN_ROUNDS 5000

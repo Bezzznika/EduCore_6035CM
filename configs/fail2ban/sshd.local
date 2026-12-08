@@ -1,0 +1,5 @@
+# /etc/fail2ban/jail.d/sshd.local  (copied to the server by scripts/04_server_harden.sh)
+[sshd]
+enabled = true
+maxretry = 5
+bantime = 15m
