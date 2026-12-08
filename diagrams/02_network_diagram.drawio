@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net">
+  <diagram id="page2" name="Network diagram">
+    <mxGraphModel dx="1572" dy="1088" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="940" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="c1" parent="1" style="text;html=1;whiteSpace=wrap;fontSize=20;align=left;verticalAlign=top;strokeColor=none;fillColor=none;fontColor=#000000;spacing=6" value="&lt;b&gt;Network diagram - virtual network, subnet, firewall rules and VM&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:13px&quot;&gt;VirtualBox bridges the VM onto the lab LAN. ufw on the VM plays the role of a cloud &#39;security group&#39;.&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="1540" x="30" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="c2" parent="1" style="ellipse;shape=cloud;fillColor=#f5f5f5;strokeColor=#666666;whiteSpace=wrap;html=1;fontSize=11;align=center;verticalAlign=middle;strokeWidth=1;fontColor=#000000;spacing=6" value="&lt;b&gt;Internet&lt;/b&gt;&lt;br&gt;(outbound only: apt updates)" vertex="1">
+          <mxGeometry height="80" width="220" x="1250" y="5" as="geometry" />
+        </mxCell>
+        <mxCell id="c3" parent="1" style="fillColor=#f5f5f5;strokeColor=#666666;whiteSpace=wrap;html=1;fontSize=12;align=left;verticalAlign=top;strokeWidth=1;fontColor=#000000;rounded=1;arcSize=6;container=1;collapsible=0;recursiveResize=0;spacing=6" value="&lt;b&gt;Lab LAN / virtual network&lt;/b&gt; - subnet 10.0.7.0/24" vertex="1">
+          <mxGeometry height="810" width="1520" x="40" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="c4" parent="c3" style="fillColor=#ffffff;strokeColor=#666666;whiteSpace=wrap;html=1;fontSize=11;align=center;verticalAlign=middle;strokeWidth=1;fontColor=#000000;rounded=1;arcSize=6;spacing=6" value="&lt;b&gt;Lab router / gateway&lt;/b&gt;" vertex="1">
+          <mxGeometry height="50" width="200" x="1220" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="c6" parent="c3" style="fillColor=#fff2cc;strokeColor=#d6b656;whiteSpace=wrap;html=1;fontSize=12;align=center;verticalAlign=middle;strokeWidth=1;fontColor=#000000;rounded=1;arcSize=6;spacing=6" value="&lt;b&gt;Student / lecturer devices&lt;/b&gt;&lt;br&gt;browsers on the lab LAN" vertex="1">
+          <mxGeometry height="90" width="240" x="40" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="c7" parent="c3" style="fillColor=#f8cecc;strokeColor=#b85450;whiteSpace=wrap;html=1;fontSize=12;align=center;verticalAlign=middle;strokeWidth=1;fontColor=#000000;rounded=1;arcSize=6;dashed=1;spacing=6" value="&lt;b&gt;Any other LAN device&lt;/b&gt;&lt;br&gt;(untrusted, e.g. an attacker)" vertex="1">
+          <mxGeometry height="90" width="240" x="40" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="c8" parent="c3" style="fillColor=#ffe6cc;strokeColor=#d79b00;whiteSpace=wrap;html=1;fontSize=12;align=left;verticalAlign=top;strokeWidth=1;fontColor=#000000;rounded=1;arcSize=6;container=1;collapsible=0;recursiveResize=0;spacing=6" value="&lt;b&gt;Admin MacBook&lt;/b&gt; (macOS host, the admin IP)" vertex="1">
+          <mxGeometry height="730" width="760" x="360" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="c9" parent="c8" style="fillColor=#ffffff;strokeColor=#666666;whiteSpace=wrap;html=1;fontSize=11;align=center;verticalAlign=middle;strokeWidth=1;fontColor=#000000;rounded=1;arcSize=6;spacing=6" value="&lt;b&gt;Terminal&lt;/b&gt;&lt;br&gt;SSH client + Nmap scans&lt;br&gt;(03_mac_nmap_scan.sh)" vertex="1">
+          <mxGeometry height="80" width="300" x="40" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="c10" parent="c8" style="fillColor=#ffffff;strokeColor=#666666;whiteSpace=wrap;html=1;fontSize=11;align=center;verticalAlign=middle;strokeWidth=1;fontColor=#000000;rounded=1;arcSize=6;spacing=6" value="&lt;b&gt;VirtualBox network adapter&lt;/b&gt;&lt;br&gt;bridged to the lab LAN" vertex="1">
+          <mxGeometry height="80" width="330" x="390" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="c11" parent="c8" style="fillColor=#f5f5f5;strokeColor=#666666;whiteSpace=wrap;html=1;fontSize=12;align=right;verticalAlign=top;strokeWidth=1;fontColor=#000000;rounded=1;arcSize=6;container=1;collapsible=0;recursiveResize=0;spacing=6" value="&lt;b&gt;Ubuntu Server VM - NIC 10.0.7.121&lt;/b&gt;" vertex="1">
+          <mxGeometry height="540" width="680" x="40" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="c12" parent="c11" style="fillColor=#f8cecc;strokeColor=#b85450;whiteSpace=wrap;html=1;fontSize=11;align=center;verticalAlign=middle;strokeWidth=1;fontColor=#000000;rounded=1;arcSize=6;spacing=6" value="&lt;b&gt;ufw&lt;/b&gt;" vertex="1">
+          <mxGeometry height="480" width="60" x="20" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="c13" parent="c11" style="fillColor=#f8cecc;strokeColor=#b85450;whiteSpace=wrap;html=1;fontSize=11;align=center;verticalAlign=middle;strokeWidth=1;fontColor=#000000;rounded=1;arcSize=6;spacing=6" value="&lt;b&gt;sshd :22&lt;/b&gt;&lt;br&gt;keys, no root login" vertex="1">
+          <mxGeometry height="80" width="240" x="140" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="c14" parent="c11" style="fillColor=#f8cecc;strokeColor=#b85450;whiteSpace=wrap;html=1;fontSize=11;align=center;verticalAlign=middle;strokeWidth=1;fontColor=#000000;rounded=1;arcSize=6;spacing=6" value="&lt;b&gt;fail2ban&lt;/b&gt;&lt;br&gt;bans an IP after 5 failed SSH logins (15 min)" vertex="1">
+          <mxGeometry height="80" width="230" x="430" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="c15" parent="c11" style="fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;html=1;fontSize=11;align=center;verticalAlign=middle;strokeWidth=1;fontColor=#000000;rounded=1;arcSize=6;spacing=6" value="&lt;b&gt;Nginx :80 / :443&lt;/b&gt;&lt;br&gt;80 redirects to HTTPS" vertex="1">
+          <mxGeometry height="80" width="240" x="140" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="c16" parent="c11" style="fillColor=#dae8fc;strokeColor=#6c8ebf;whiteSpace=wrap;html=1;fontSize=11;align=center;verticalAlign=middle;strokeWidth=1;fontColor=#000000;rounded=1;arcSize=6;spacing=6" value="&lt;b&gt;PHP-FPM + Moodle&lt;/b&gt;&lt;br&gt;no network port&lt;br&gt;(local unix socket)" vertex="1">
+          <mxGeometry height="80" width="230" x="430" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="c17" parent="c11" style="fillColor=#d5e8d4;strokeColor=#82b366;whiteSpace=wrap;html=1;fontSize=11;align=center;verticalAlign=middle;strokeWidth=1;fontColor=#000000;rounded=1;arcSize=6;spacing=6" value="&lt;b&gt;PostgreSQL :5432&lt;/b&gt;&lt;br&gt;listens on localhost + 10.0.7.121, TLS only" vertex="1">
+          <mxGeometry height="90" width="240" x="140" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="c18" parent="c11" style="fillColor=#e1d5e7;strokeColor=#9673a6;whiteSpace=wrap;html=1;fontSize=11;align=center;verticalAlign=middle;strokeWidth=1;fontColor=#000000;rounded=1;arcSize=6;spacing=6" value="&lt;b&gt;Not exposed&lt;/b&gt;&lt;br&gt;/var/moodledata&lt;br&gt;Restic repo /srv/backups" vertex="1">
+          <mxGeometry height="90" width="230" x="430" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="c19" parent="c11" style="text;html=1;whiteSpace=wrap;fontSize=11;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontColor=#000000;spacing=6" value="Port 5432 is allowed only from 10.0.7.121 (the server itself), so nothing on the LAN can reach the database." vertex="1">
+          <mxGeometry height="50" width="520" x="140" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="c20" parent="c3" style="fillColor=#f8cecc;strokeColor=#b85450;whiteSpace=wrap;html=1;fontSize=12;align=left;verticalAlign=top;strokeWidth=1;fontColor=#000000;rounded=1;arcSize=6;spacing=6" value="&lt;b&gt;ufw rules - the host &#39;security group&#39;&lt;/b&gt;&lt;hr&gt;Default: &lt;b&gt;deny&lt;/b&gt; incoming, allow outgoing&lt;br&gt;&lt;br&gt;ALLOW 22/tcp from admin IP only&lt;br&gt;ALLOW 80/tcp from anywhere (redirect)&lt;br&gt;ALLOW 443/tcp from anywhere (Moodle)&lt;br&gt;ALLOW 5432/tcp from host only&lt;br&gt;&lt;br&gt;Everything else: &lt;b&gt;DENY&lt;/b&gt;" vertex="1">
+          <mxGeometry height="250" width="340" x="1150" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="c5" edge="1" parent="1" source="c4" style="edgeStyle=none;html=1;rounded=0;strokeColor=#333333;strokeWidth=1.5;endArrow=block;endFill=1;fontSize=10;labelBackgroundColor=#ffffff;fontColor=#333333;startArrow=block;startFill=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=0.95;entryDx=0;entryDy=0" target="c2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c21" edge="1" parent="1" source="c6" style="edgeStyle=none;html=1;rounded=0;strokeColor=#333333;strokeWidth=1.5;endArrow=block;endFill=1;fontSize=10;labelBackgroundColor=#ffffff;fontColor=#333333;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0" target="c15" value="HTTPS 443 / HTTP 80">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="360" y="345" />
+              <mxPoint x="360" y="550" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c22" edge="1" parent="1" source="c9" style="edgeStyle=none;html=1;rounded=0;strokeColor=#b85450;strokeWidth=1.5;endArrow=block;endFill=1;fontSize=10;labelBackgroundColor=#ffffff;fontColor=#b85450;dashed=1;exitX=0.35;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0" target="c13" value="SSH 22">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="545" y="420" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c23" edge="1" parent="1" source="c7" style="edgeStyle=none;html=1;rounded=0;strokeColor=#b85450;strokeWidth=1.5;endArrow=block;endFill=1;fontSize=10;labelBackgroundColor=#ffffff;fontColor=#b85450;dashed=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.59375;entryDx=0;entryDy=0" target="c12" value="22 / 5432: DENIED">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c24" edge="1" parent="1" source="c15" style="edgeStyle=none;html=1;rounded=0;strokeColor=#333333;strokeWidth=1.5;endArrow=block;endFill=1;fontSize=10;labelBackgroundColor=#ffffff;fontColor=#333333;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0" target="c16" value="socket">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c25" edge="1" parent="1" source="c16" style="edgeStyle=none;html=1;rounded=0;strokeColor=#333333;strokeWidth=1.5;endArrow=block;endFill=1;fontSize=10;labelBackgroundColor=#ffffff;fontColor=#333333;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0" target="c17" value="SQL over TLS">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="985" y="625" />
+              <mxPoint x="850" y="625" />
+              <mxPoint x="850" y="685" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c26" edge="1" parent="1" source="c10" style="edgeStyle=none;html=1;rounded=0;strokeColor=#333333;strokeWidth=1.5;endArrow=block;endFill=1;fontSize=10;labelBackgroundColor=#ffffff;fontColor=#333333;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0" target="c4" value="outbound updates">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1200" y="240" />
+              <mxPoint x="1200" y="155" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
