@@ -1,0 +1,32 @@
+# Never commit secrets, keys, certificates, backups or disk images.
+.env
+*.env
+*.key
+*.pem
+*.p12
+*.pfx
+*.csr
+id_ed25519*
+id_rsa*
+!*.pub
+*password*.txt
+.restic-password
+config.php
+
+# Backups, dumps and VM images
+backups/
+restic-repo/
+*.sql
+*.dump
+*.tar.gz
+*.vdi
+*.ova
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+~$*
