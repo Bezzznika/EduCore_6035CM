@@ -1,0 +1,7 @@
+[Unit]
+Description=Moodle cron
+[Service]
+Type=oneshot
+User=www-data
+Environment=PGSSLMODE=require
+ExecStart=/usr/bin/php /var/www/moodle/admin/cli/cron.php
